@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mazda | Placer de conducir</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="brand">
+            <img src="logo.png" alt="Mazda Logo" class="logo-header">
+            <h1>MAZDA</h1>
+        </div>
+        <nav class="nav-principal">
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#contacto">Configurar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor-principal">
+        <section id="inicio" class="hero">
+            <div class="hero-content">
+                <h2>El arte del movimiento</h2>
+                <p>Diseño Kodo: capturando la energía incluso en reposo.</p>
+            </div>
+        </section>
+
+        <section id="modelos" class="seccion-modelos">
+            <h3 class="titulo-seccion">Nuestra Línea</h3>
+            <div class="grupo-tarjetas">
+                
+                <article class="tarjeta-auto">
+                    <div class="contenedor-img">
+                        <span class="badge">NUEVO</span>
+                        <img src="mazda3.jpg" alt="Mazda 3">
+                        <div class="overlay-specs">
+                            <ul>
+                                <li><strong>HP:</strong> 186</li>
+                                <li><strong>Motor:</strong> 2.5L Skyactiv-G</li>
+                                <li><strong>Rendimiento:</strong> 15.2 km/l</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h4>Mazda 3</h4>
+                    <p>Deportividad y elegancia en un hatchback.</p>
+                </article>
+
+                <article class="tarjeta-auto">
+                    <div class="contenedor-img">
+                        <span class="badge">SEDÁN</span>
+                        <img src="mazda6.jpg" alt="Mazda 6">
+                        <div class="overlay-specs">
+                            <ul>
+                                <li><strong>HP:</strong> 227 (Turbo)</li>
+                                <li><strong>Motor:</strong> 2.5L Turbo</li>
+                                <li><strong>Rendimiento:</strong> 13.5 km/l</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h4>Mazda 6</h4>
+                    <p>elegancia hecha sedán.</p>
+                </article>
+
+                <article class="tarjeta-auto">
+                    <div class="contenedor-img">
+                        <span class="badge">CROSSOVER</span>
+                        <img src="cx3.jpg" alt="Mazda CX-3">
+                        <div class="overlay-specs">
+                            <ul>
+                                <li><strong>HP:</strong> 148</li>
+                                <li><strong>Motor:</strong> 2.0L Skyactiv-G</li>
+                                <li><strong>Tracción:</strong> 2WD / AWD</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h4>Mazda CX-3</h4>
+                    <p>Agilidad urbana con estilo SUV.</p>
+                </article>
+
+                <article class="tarjeta-auto">
+                    <div class="contenedor-img">
+                        <span class="badge">MILD-HYBRID</span>
+                        <img src="cx30.jpg" alt="Mazda CX-30">
+                        <div class="overlay-specs">
+                            <ul>
+                                <li><strong>HP:</strong> 153</li>
+                                <li><strong>Motor:</strong> e-Skyactiv G</li>
+                                <li><strong>Rendimiento:</strong> 16.1 km/l</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h4>Mazda CX-30</h4>
+                    <p>El equilibrio perfecto entre espacio y deportividad.</p>
+                </article>
+
+                <article class="tarjeta-auto">
+                    <div class="contenedor-img">
+                        <span class="badge">MÁS VENDIDO</span>
+                        <img src="cx5.jpg" alt="Mazda CX-5">
+                        <div class="overlay-specs">
+                            <ul>
+                                <li><strong>HP:</strong> 188</li>
+                                <li><strong>Motor:</strong> 2.5L Skyactiv-G</li>
+                                <li><strong>Capacidad:</strong> 5 Pasajeros</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h4>Mazda CX-5</h4>
+                    <p>Poder y elegancia hecho SUV.</p>
+                </article>
+
+                <article class="tarjeta-auto">
+                    <div class="contenedor-img">
+                        <span class="badge">PREMIUM</span>
+                        <img src="cx9.jpg" alt="Mazda CX-9">
+                        <div class="overlay-specs">
+                            <ul>
+                                <li><strong>HP:</strong> 250 (Turbo)</li>
+                                <li><strong>Tracción:</strong> i-Activ AWD</li>
+                                <li><strong>Capacidad:</strong> 3 Filas / 7 Pasajeros</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <h4>Mazda CX-9</h4>
+                    <p>Lujo para toda la familia.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <section id="contacto" class="contacto-premium">
+        <div class="formulario-box">
+            <h3>Configura tu Mazda</h3>
+            <form class="formulario-diseno">
+                <div class="campo-grupo">
+                    <label>Modelo deseado</label>
+                    <select required>
+                        <option value="" disabled selected>Selecciona un vehículo</option>
+                        <option value="mazda3">Mazda 3</option>
+                        <option value="mazda6">Mazda 6</option>
+                        <option value="cx3">Mazda CX-3</option>
+                        <option value="cx30">Mazda CX-30</option>
+                        <option value="cx5">Mazda CX-5</option>
+                        <option value="cx9">Mazda CX-9</option>
+                    </select>
+                </div>
+                
+                <div class="campo-grupo">
+                    <label>Motorización</label>
+                    <input type="text" placeholder="Ej: 2.5L Turbo o Skyactiv-G" required>
+                </div>
+
+                <button type="submit">Enviar Configuración</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="pie-pagina-complejo">
+        <div class="footer-columna">
+            <img src="logo.png" alt="Mazda Logo" class="logo-footer">
+            <p>Placer de conducir. El arte del movimiento llevado a su máxima expresión en cada curva.</p>
+        </div>
+        <div class="footer-columna">
+            <h4>Enlaces Rápidos</h4>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#modelos">Modelos</a></li>
+                <li><a href="#contacto">Configurar</a></li>
+            </ul>
+        </div>
+        <div class="footer-columna">
+            <h4>Contacto</h4>
+            <p>📍 Vergara # 165 Estación de Metro Los Héroes</p>
+            <p>✉️ contacto@.com</p>
+            <p style="margin-top: 15px; color: #555;">&copy; 2026 - IP-CFT Santo Tomás | Programación Web</p>
+        </div>
+    </footer>
+
+</body>
+</html>

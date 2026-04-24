@@ -1,0 +1,397 @@
+/* ==========================================
+   1. VARIABLES Y BASE
+   ========================================== */
+:root {
+    --mazda-red: #8b0000;
+    --mazda-red-bright: #b71234;
+    --dark-bg: #0a0a0a;
+    --card-bg: #161616;
+    --text-color: #f5f5f5;
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.6;
+}
+
+/* ==========================================
+   2. HEADER ELEGANTE Y LOGO
+   ========================================== */
+.header-principal {
+    background: rgba(0, 0, 0, 0.9);
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(139, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-header {
+    height: 45px;
+    width: auto;
+}
+
+.brand h1 {
+    font-weight: 300;
+    letter-spacing: 8px;
+    color: #fff;
+}
+
+.nav-principal ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-principal a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.nav-principal a:hover {
+    color: var(--mazda-red-bright);
+}
+
+/* ==========================================
+   3. HERO (CON IMAGEN DE FONDO) Y SECCIONES
+   ========================================== */
+.hero {
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+                url('fondo-mazda.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+    border-radius: 0 0 50px 50px;
+}
+
+.hero h2 {
+    font-size: 3.5rem;
+    font-weight: 200;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.titulo-seccion {
+    text-align: center;
+    padding: 50px 0;
+    font-weight: 300;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   4. TARJETAS DE AUTOS
+   ========================================== */
+.grupo-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 40px;
+    padding: 0 10%;
+    margin-bottom: 80px;
+}
+
+.tarjeta-auto {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding-bottom: 25px;
+    overflow: hidden;
+    transition: var(--transition);
+    border: 1px solid #222;
+    text-align: center;
+}
+
+.tarjeta-auto:hover {
+    transform: translateY(-10px);
+    border-color: var(--mazda-red-bright);
+    box-shadow: 0 10px 30px rgba(139, 0, 0, 0.2);
+}
+
+.contenedor-img {
+    width: 100%;
+    height: 180px;
+    background: #222;
+    overflow: hidden;
+    position: relative; /* Necesario para los overlays y badges */
+}
+
+.contenedor-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.tarjeta-auto:hover img {
+    transform: scale(1.1);
+}
+
+.tarjeta-auto h4 {
+    margin-top: 20px;
+    font-weight: 400;
+    color: #fff;
+}
+
+/* ==========================================
+   5. EXTRAS: BADGES Y OVERLAY DE ESPECIFICACIONES
+   ========================================== */
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: var(--mazda-red-bright);
+    color: white;
+    padding: 5px 12px;
+    font-size: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 4px;
+    z-index: 2;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.overlay-specs {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+    z-index: 1;
+}
+
+.tarjeta-auto:hover .overlay-specs {
+    bottom: 0; 
+}
+
+.overlay-specs ul {
+    list-style: none;
+    text-align: left;
+    color: #ddd;
+    font-size: 13px;
+    padding: 0 20px;
+}
+
+.overlay-specs ul li {
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 4px;
+}
+
+.overlay-specs ul li strong {
+    color: var(--mazda-red-bright);
+    font-weight: 600;
+}
+
+/* ==========================================
+   6. CONTACTO PREMIUM
+   ========================================== */
+.contacto-premium {
+    padding: 100px 10%;
+    background: linear-gradient(transparent, #111);
+}
+
+.formulario-box {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 20px;
+    border-top: 4px solid var(--mazda-red);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+.formulario-box h3 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.formulario-diseno {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-grupo label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+}
+
+.formulario-diseno input, 
+.formulario-diseno select {
+    padding: 15px;
+    background: #252525;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+    transition: var(--transition);
+}
+
+.formulario-diseno input:focus, 
+.formulario-diseno select:focus {
+    border-color: var(--mazda-red-bright);
+}
+
+.formulario-diseno button {
+    padding: 18px;
+    margin-top: 10px;
+    background: var(--mazda-red);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: var(--transition);
+}
+
+.formulario-diseno button:hover {
+    background: var(--mazda-red-bright);
+    box-shadow: 0 5px 15px rgba(183, 18, 52, 0.4);
+}
+
+/* ==========================================
+   7. FOOTER COMPLEJO
+   ========================================== */
+.pie-pagina-complejo {
+    background-color: #050505;
+    padding: 60px 10%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+    border-top: 2px solid #1a1a1a;
+    font-size: 13px;
+    color: #888;
+}
+
+.logo-footer {
+    height: 35px;
+    margin-bottom: 20px;
+    opacity: 0.7;
+    transition: var(--transition);
+}
+
+.footer-columna h4 {
+    color: #fff;
+    margin-bottom: 25px;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.footer-columna ul {
+    list-style: none;
+}
+
+.footer-columna ul li {
+    margin-bottom: 12px;
+}
+
+.footer-columna a {
+    color: #888;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-columna a:hover {
+    color: var(--mazda-red-bright);
+    padding-left: 5px;
+}
+
+/* ==========================================
+   8. DISEÑO RESPONSIVO (MOBILE)
+   ========================================== */
+@media (max-width: 768px) {
+    .header-principal {
+        padding: 15px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .brand {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .brand h1 {
+        font-size: 24px;
+        letter-spacing: 4px;
+    }
+
+    .nav-principal ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 50vh;
+        border-radius: 0 0 30px 30px;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+    
+    .grupo-tarjetas {
+        grid-template-columns: 1fr;
+        padding: 0 5%;
+        gap: 25px;
+    }
+
+    .contacto-premium {
+        padding: 60px 5%;
+    }
+
+    .formulario-box {
+        padding: 25px 20px;
+    }
+
+    .pie-pagina-complejo {
+        text-align: center;
+    }
+}
